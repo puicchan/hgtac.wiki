@@ -16,7 +16,7 @@ When adding support for new Azure service, we adhere to the following principles
 1. **Secured by desige**: we support managed identity (keyless access) whenever possible.
 2. **Keep it simple**: we prioritize the simplest getting started experience for the Azure service
 3. **Guided but familiar**: guided path always follows the same pattern established by existing supported Azure services. 
-3. **Not management plane**: azd (compose) is not meant to manage Azure resources. Customers should use az instead.  
-4. **Opinionated but informative**: we are opinionated but always  to provide guidance/links to help customers.
+3. **Not management plane**: azd (compose) is not meant for managing Azure resources. Customers should use az instead.  
+4. **Opinionated but informative**: we are opinionated but always provide guidance/links to help customers.
 
 
